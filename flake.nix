@@ -20,7 +20,7 @@
             owner = "openwall";
             repo = "john";
             rev = "f514ece8ec4ae5e38ad75aaa322eac86d73dcd76";
-            sha256 = "sha256-Fzt9KnMFBTdPpQMSlXe/zG9LMylAZnC6uzU4yJ6HSUk=";
+            sha256 = "sha256-zO1/KUJe3LvYCGlwVpNg5uDwPRD0ql/7anErb7tywC0=";
           };
           patches = [ ];
         });
